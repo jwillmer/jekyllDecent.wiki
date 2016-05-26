@@ -10,6 +10,7 @@ This blog (template) works with a static site generator named [Jekyll](https://j
   - [Detailed tutorial by Burela](https://davidburela.wordpress.com/2015/11/28/easily-install-jekyll-on-windows-with-3-command-prompt-entries-and-chocolatey/) 
 - To locally display the blog and auto update on file changes open a command prompt and type `jekyll serve`
 - To build the static site you can use the generated site folder that Jekyll creates when you use `jekyll serve` or you can build it explicitly with `jekyll build`.
+- If you like to use GitHub to host your blog you can fork this project and publish the code to `gh-pages`. GitHub has jekyll included and will generate the site for you.
 
 ## Content
 
